@@ -1,0 +1,241 @@
+﻿-------------------------------------
+Beginning build from Source
+Version Control.accda
+VCS Version 4.1.2
+Full Path: D:\Leo\Version_Control_v4.1.2\Version Control.accda
+Export Folder: D:\Leo\Version_Control_v4.1.2\Version Control.accda.src\
+10-Mar-26 4:52:52 PM
+-------------------------------------
+Saving backup of original database...
+Saved as Version Control_VCSBackup2.accda.
+Created blank database for import. (v12)
+Removing non built-in references...
+  Removed DAO
+  Removed stdole
+Scanning source files...
+No db connections source files found.
+No vbe forms source files found.
+No proj properties source files found.
+No saved specs source files found.
+No commandbars source files found.
+No shared images source files found.
+No imex specs source files found.
+No reports source files found.
+No table data source files found.
+No table data macros source files found.
+No relations source files found.
+No hidden attributes source files found.
+-------------------------------------
+-------------------------------------
+Importing project...          
+  project.json
+[1]
+-------------------------------------
+Importing vb project...       
+  vbe-project.json
+[1]
+-------------------------------------
+Importing vbe references...   
+  vbe-references.json
+[1]
+-------------------------------------
+Importing modules...          
+  modAddInMenu.bas
+  modAPI.bas
+  modCOMAddIn.bas
+  modConnect.bas
+  modConstants.bas
+  modDatabase.bas
+  modEncoding.bas
+  modErrorHandling.bas
+  modExportOnSaveHook.bas
+  modFileAccess.bas
+  modFileWinAPI.bas
+  modFunctions.bas
+  modHash.bas
+  modImportExport.bas
+  modInstall.bas
+  modJsonConverter.bas
+  modLibReference.bas
+  modObjects.bas
+  modOrphaned.bas
+  modRepair.bas
+  modResource.bas
+  modRibbonStrings.bas
+  modSqlFunctions.bas
+  modStaging.bas
+  modTimer.bas
+  modUIAutomation.bas
+  modUnitTesting.bas
+  modUtcConverter.bas
+  modVbeForm.bas
+  modVCSUtility.bas
+  modWizHook.bas
+  modZip.bas
+  clsAdpFunction.cls
+  clsAdpProcedure.cls
+  clsAdpServerView.cls
+  clsAdpTable.cls
+  clsAdpTrigger.cls
+  clsConcat.cls
+  clsConflictItem.cls
+  clsConflicts.cls
+  clsConnectionODBC.cls
+  clsDbCommandBar.cls
+  clsDbConnection.cls
+  clsDbDocument.cls
+  clsDbForm.cls
+  clsDbHiddenAttribute.cls
+  clsDbImexSpec.cls
+  clsDbMacro.cls
+  clsDbModule.cls
+  clsDbNavPaneGroup.cls
+  clsDbProject.cls
+  clsDbProjProperty.cls
+  clsDbProperty.cls
+  clsDbQuery.cls
+  clsDbRelation.cls
+  clsDbReport.cls
+  clsDbSavedSpec.cls
+  clsDbSharedImage.cls
+  clsDbTableData.cls
+  clsDbTableDataMacro.cls
+  clsDbTableDef.cls
+  clsDbTheme.cls
+  clsDbVbeForm.cls
+  clsDbVbeProject.cls
+  clsDbVbeReference.cls
+  clsDevMode.cls
+  clsDotEnv.cls
+  clsGitIntegration.cls
+  clsJob.cls
+  clsLblProg.cls
+  clsLog.cls
+  clsOptions.cls
+  clsPerformance.cls
+  clsPerformanceItem.cls
+  clsSchemaMsSql.cls
+  clsSchemaMySql.cls
+  clsSourceParser.cls
+  clsSqlFormatter.cls
+  clsTranslation.cls
+  clsVCSIndex.cls
+  clsVCSIndexItem.cls
+  clsVersionControl.cls
+  clsViewDiff.cls
+  clsWorker.cls
+  IDbComponent.cls
+  IDbSchema.cls
+[86]
+-------------------------------------
+Importing themes...           
+  Office Theme.thmx
+[1]
+-------------------------------------
+Importing db properties...    
+  dbs-properties.json
+[1]
+-------------------------------------
+Importing tables...           
+  tblConflicts.xml
+  tblLanguages.xml
+  tblResources.xml
+  tblStrings.xml
+  tblTableData.xml
+  tblTranslation.xml
+[6]
+-------------------------------------
+Importing queries...          
+  qryMsSqlServerObjects.bas
+  qryMySqlServerObjects.bas
+  qryNavPaneGroups.bas
+  qryStrings.bas
+  qryTranslatedStrings.bas
+[5]
+-------------------------------------
+Importing forms...            
+  frmVCSConflict.bas
+  frmVCSConflictList.bas
+  frmVCSDatabase.bas
+  frmVCSInstall.bas
+  frmVCSMain.bas
+  frmVCSOptions.bas
+  frmVCSSplitFiles.bas
+  frmVCSTableData.bas
+[8]
+-------------------------------------
+Importing macros...           
+  autoexec.bas
+[1]
+-------------------------------------
+Importing doc properties...   
+  documents.json
+[1]
+-------------------------------------
+Importing nav pane groups...  
+  nav-pane-groups.json
+[1]
+-------------------------------------
+Done. (5.4 seconds)
+
+--------------------------------------------------
+                PERFORMANCE REPORTS
+--------------------------------------------------
+Category                      Count     Seconds
+--------------------------------------------------
+Modules                       86        2.40
+Forms                         8         1.48
+DB Properties                 1         0.19
+Tables                        6         0.17
+Queries                       5         0.08
+VBE References                1         0.08
+Project                       1         0.07
+Themes                        1         0.06
+Nav Pane Groups               1         0.03
+Doc Properties                1         0.03
+Macros                        1         0.03
+VB Project                    1         0.03
+--------------------------------------------------
+TOTALS:                       113       4.64
+--------------------------------------------------
+
+--------------------------------------------------
+Operations                    Count     Seconds
+--------------------------------------------------
+App.LoadFromText()            14        0.90
+Import VBE Module             86        0.35
+Increment Progress            113       0.35
+Create new database           1         0.27
+Get File List                 18        0.21
+Parse VBA Module              86        0.19
+Convert to JSON               282       0.16
+Console Updates               5         0.15
+Write File                    94        0.14
+modVCSUtility.LoadComponentFr 
+omText                        14        0.13
+Get VBA Hash                  94        0.11
+Get File Property Hash        113       0.11
+Delete File                   123       0.10
+Read File                     110       0.07
+Parse JSON                    8         0.07
+Save Stream to File           14        0.05
+Compute SHA256                227       0.05
+modFileAccess.VerifyPath      123       0.04
+Get Modified Date             224       0.03
+Scan Source Files             1         0.02
+Read File Bytes               26        0.02
+Add GUID References           11        0.01
+Parse JSON ISO Date           229       0.01
+Clear References              1         0.01
+Create MSysResources Table    1         0.01
+Load Stream from File         14        0.01
+Copy Stream                   14        0.00
+Enc. utf-8 as utf-16          14        0.00
+Check for linked table        1         0.00
+Write Binary File             1         0.00
+modFileAccess.GetUncPath      1         0.00
+--------------------------------------------------
+Other Operations                        1.82
+--------------------------------------------------
+
+

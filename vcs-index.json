@@ -1,0 +1,843 @@
+﻿{
+  "Info": {
+    "Class": "clsVCSIndex",
+    "Description": "Version Control System Index"
+  },
+  "Items": {
+    "MergeBuildDate": null,
+    "FullBuildDate": "2026-03-10T11:22:59.000Z",
+    "ExportDate": "2026-03-10T11:16:35.000Z",
+    "FullExportDate": "2026-03-10T11:08:57.000Z",
+    "OptionsHash": "e599266",
+    "LastMergedCommit": "",
+    "Components": {
+      "DB Connections": {
+        "db-connection.json": {
+        }
+      },
+      "DB Properties": {
+        "dbs-properties.json": {
+          "FileHash": "d19a90b",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "2c04901",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        }
+      },
+      "Doc Properties": {
+        "documents.json": {
+          "FileHash": "b84f407",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "613914b",
+          "ImportDate": "2026-03-10T11:22:57.000Z"
+        }
+      },
+      "Forms": {
+        "frmVCSConflict.bas": {
+          "FileHash": "c8d49d2",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "954e7cc",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "frmVCSConflictList.bas": {
+          "FileHash": "0e7ff47",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "32d3368",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "frmVCSDatabase.bas": {
+          "FileHash": "753013e",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "5e5685c",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "frmVCSInstall.bas": {
+          "FileHash": "fc155d2",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "2638434",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "frmVCSMain.bas": {
+          "FileHash": "b0fe905",
+          "ExportDate": "2026-03-10T11:09:32.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "be6a392",
+          "ImportDate": "2026-03-10T11:22:57.000Z"
+        },
+        "frmVCSOptions.bas": {
+          "FileHash": "916dd03",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0485b8b",
+          "ImportDate": "2026-03-10T11:22:57.000Z"
+        },
+        "frmVCSSplitFiles.bas": {
+          "FileHash": "fe8261b",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "72dca58",
+          "ImportDate": "2026-03-10T11:22:57.000Z"
+        },
+        "frmVCSTableData.bas": {
+          "FileHash": "7197bce",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0ad7dd3",
+          "ImportDate": "2026-03-10T11:22:57.000Z"
+        }
+      },
+      "Hidden Attributes": {
+        "hidden-attributes.json": {
+        }
+      },
+      "Macros": {
+        "autoexec.bas": {
+          "FileHash": "8946635",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "4f95245",
+          "ImportDate": "2026-03-10T11:22:57.000Z"
+        }
+      },
+      "Modules": {
+        "clsAdpFunction.cls": {
+          "FileHash": "ec1ada7",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "93b6e93",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsAdpProcedure.cls": {
+          "FileHash": "cdd16c8",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "42cd553",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsAdpServerView.cls": {
+          "FileHash": "064b69d",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "917f401",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsAdpTable.cls": {
+          "FileHash": "d78b7ab",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "daea86d",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsAdpTrigger.cls": {
+          "FileHash": "96c890e",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "c99d420",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsConcat.cls": {
+          "FileHash": "a73d00a",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "c7cbf3d",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsConflictItem.cls": {
+          "FileHash": "ff23cca",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "f62a328",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsConflicts.cls": {
+          "FileHash": "9ea36de",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "6fb3d69",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsConnectionODBC.cls": {
+          "FileHash": "c52d5bb",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "8c9ca8e",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbCommandBar.cls": {
+          "FileHash": "fb92905",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "caebc41",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbConnection.cls": {
+          "FileHash": "605b5da",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "6eb69ad",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbDocument.cls": {
+          "FileHash": "75b6360",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "18aad49",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbForm.cls": {
+          "FileHash": "eefb65c",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "3d23dd4",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbHiddenAttribute.cls": {
+          "FileHash": "9f468f0",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "db7bac1",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbImexSpec.cls": {
+          "FileHash": "ccfb5c9",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "441d75f",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbMacro.cls": {
+          "FileHash": "24ae4b4",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "c0f6558",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbModule.cls": {
+          "FileHash": "96cd32b",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0ad0d38",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbNavPaneGroup.cls": {
+          "FileHash": "bd5302d",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "2613611",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbProject.cls": {
+          "FileHash": "734c8c5",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "96f0f2d",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbProjProperty.cls": {
+          "FileHash": "9ecde7a",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0a27958",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbProperty.cls": {
+          "FileHash": "2d6a9f9",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "e521e9e",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbQuery.cls": {
+          "FileHash": "c030a23",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "dc4f27c",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbRelation.cls": {
+          "FileHash": "897347c",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "affb488",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbReport.cls": {
+          "FileHash": "e7e07c7",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "d1477d3",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbSavedSpec.cls": {
+          "FileHash": "a9b66ee",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "85b683f",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbSharedImage.cls": {
+          "FileHash": "dc0e5ff",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "5d4ce4b",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "clsDbTableData.cls": {
+          "FileHash": "170b407",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "030f5a5",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDbTableDataMacro.cls": {
+          "FileHash": "ad640a3",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "059ebdc",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDbTableDef.cls": {
+          "FileHash": "1f700a8",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "8c979fa",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDbTheme.cls": {
+          "FileHash": "63f230d",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "03071bc",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDbVbeForm.cls": {
+          "FileHash": "ef2d781",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "7ce2677",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDbVbeProject.cls": {
+          "FileHash": "be7ea22",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "fd53c18",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDbVbeReference.cls": {
+          "FileHash": "34ad4b6",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0b27c07",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDevMode.cls": {
+          "FileHash": "0970d8f",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "520c48c",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsDotEnv.cls": {
+          "FileHash": "8654a4b",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "769110d",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsGitIntegration.cls": {
+          "FileHash": "ebe0074",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "7e5940e",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsJob.cls": {
+          "FileHash": "3a3e141",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "956b7ef",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsLblProg.cls": {
+          "FileHash": "6deea92",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "69121d7",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsLog.cls": {
+          "FileHash": "4174bf0",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "52fc647",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsOptions.cls": {
+          "FileHash": "2ebd08d",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "60b2659",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsPerformance.cls": {
+          "FileHash": "fec06d3",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "b8df268",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsPerformanceItem.cls": {
+          "FileHash": "5920145",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "9851b10",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsSchemaMsSql.cls": {
+          "FileHash": "ecc49b6",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "3d3fe9c",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsSchemaMySql.cls": {
+          "FileHash": "7bf11ae",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "b9d5c74",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsSourceParser.cls": {
+          "FileHash": "89c84be",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0be88e2",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsSqlFormatter.cls": {
+          "FileHash": "533269e",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0131d3e",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsTranslation.cls": {
+          "FileHash": "82c7d80",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "5141921",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsVCSIndex.cls": {
+          "FileHash": "59931e7",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "7e8197c",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsVCSIndexItem.cls": {
+          "FileHash": "5e4b1f8",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "9804236",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsVersionControl.cls": {
+          "FileHash": "0be9042",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "628201c",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsViewDiff.cls": {
+          "FileHash": "850d259",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "34e2932",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "clsWorker.cls": {
+          "FileHash": "423e6d0",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "a71f8e2",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "IDbComponent.cls": {
+          "FileHash": "d162210",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "5d65c2d",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "IDbSchema.cls": {
+          "FileHash": "6a38a48",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "a66a5d7",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        },
+        "modAddInMenu.bas": {
+          "FileHash": "d56de1d",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "3b2ea49",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modAPI.bas": {
+          "FileHash": "6ba2c58",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "e28eb28",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modCOMAddIn.bas": {
+          "FileHash": "827eaa3",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "a7c64f9",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modConnect.bas": {
+          "FileHash": "a3a52d1",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "24d2e06",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modConstants.bas": {
+          "FileHash": "c428eaa",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "20a44f3",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modDatabase.bas": {
+          "FileHash": "5c115d3",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "1c91816",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modEncoding.bas": {
+          "FileHash": "a070d7d",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "b280f09",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modErrorHandling.bas": {
+          "FileHash": "af74f49",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "f1b0e6d",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modExportOnSaveHook.bas": {
+          "FileHash": "b026924",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "2548490",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modFileAccess.bas": {
+          "FileHash": "4dee2b5",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "38b9b3a",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modFileWinAPI.bas": {
+          "FileHash": "396f843",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "1373e64",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modFunctions.bas": {
+          "FileHash": "6502b57",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "45f95e1",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modHash.bas": {
+          "FileHash": "d51609c",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "e81364d",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modImportExport.bas": {
+          "FileHash": "db32891",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "de63eca",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modInstall.bas": {
+          "FileHash": "fa13c3a",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "05bd456",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modJsonConverter.bas": {
+          "FileHash": "3c45d66",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "b209e69",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modLibReference.bas": {
+          "FileHash": "c2a42ae",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "e7585d8",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modObjects.bas": {
+          "FileHash": "48ab53f",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "c9db462",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modOrphaned.bas": {
+          "FileHash": "53dcd57",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "0985e5a",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modRepair.bas": {
+          "FileHash": "8f5eb12",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "323c863",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modResource.bas": {
+          "FileHash": "870ca5d",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "1ce9cc7",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        },
+        "modRibbonStrings.bas": {
+          "FileHash": "6b42858",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "a87c5bd",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modSqlFunctions.bas": {
+          "FileHash": "83970f5",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "36059a9",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modStaging.bas": {
+          "FileHash": "bbb0d4f",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "ba9abbb",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modTimer.bas": {
+          "FileHash": "bb1370d",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "e55d527",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modUIAutomation.bas": {
+          "FileHash": "0608b1a",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "7b51d17",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modUnitTesting.bas": {
+          "FileHash": "d83defb",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "a30880f",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modUtcConverter.bas": {
+          "FileHash": "7d1465c",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "d9ff610",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modVbeForm.bas": {
+          "FileHash": "31d717b",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "944b78b",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modVCSUtility.bas": {
+          "FileHash": "be75935",
+          "ExportDate": "2026-03-10T11:08:55.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "c6ceaf6",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modWizHook.bas": {
+          "FileHash": "6e16226",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "45cc005",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        },
+        "modZip.bas": {
+          "FileHash": "f7d5390",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "7a756d0",
+          "ImportDate": "2026-03-10T11:22:54.000Z"
+        }
+      },
+      "Nav Pane Groups": {
+        "nav-pane-groups.json": {
+          "FileHash": "38abb22",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "7a88e7a",
+          "ImportDate": "2026-03-10T11:22:57.000Z"
+        }
+      },
+      "Proj Properties": {
+        "proj-properties.json": {
+        }
+      },
+      "Project": {
+        "project.json": {
+          "FileHash": "19c3478",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "1c23784",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        }
+      },
+      "Queries": {
+        "qryMsSqlServerObjects.bas": {
+          "FileHash": "3631bca",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "4986e23",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "qryMySqlServerObjects.bas": {
+          "FileHash": "f39476d",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "f8a5929",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "qryNavPaneGroups.bas": {
+          "FileHash": "46c82f0",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "1ec783e",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "qryStrings.bas": {
+          "FileHash": "8050168",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "9de0a67",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "qryTranslatedStrings.bas": {
+          "FileHash": "0e34c5a",
+          "ExportDate": "2026-03-10T11:08:57.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "d03286d",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        }
+      },
+      "Tables": {
+        "tblConflicts.xml": {
+          "FileHash": "c6ad07f",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "f4e2b75",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "tblLanguages.xml": {
+          "FileHash": "ddab792",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "77b3bb6",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "tblResources.xml": {
+          "FileHash": "cf12ead",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "05a57cf",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "tblStrings.xml": {
+          "FileHash": "4d518b7",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "4716b8b",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "tblTableData.xml": {
+          "FileHash": "a73f4d1",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "b6a707e",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        },
+        "tblTranslation.xml": {
+          "FileHash": "7184b1d",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "486649b",
+          "ImportDate": "2026-03-10T11:22:56.000Z"
+        }
+      },
+      "Themes": {
+        "Office Theme.thmx": {
+          "FileHash": "12d2d0b",
+          "ExportDate": "2026-03-10T11:08:56.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "9eeb61d",
+          "ImportDate": "2026-03-10T11:22:55.000Z"
+        }
+      },
+      "VB Project": {
+        "vbe-project.json": {
+          "FileHash": "33fd510",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "a9d4485",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        }
+      },
+      "VBE References": {
+        "vbe-references.json": {
+          "FileHash": "b01c746",
+          "ExportDate": "2026-03-10T11:08:54.000Z",
+          "SourceModified": null,
+          "FilePropertiesHash": "7b9d80d",
+          "ImportDate": "2026-03-10T11:22:53.000Z"
+        }
+      }
+    }
+  }
+}
